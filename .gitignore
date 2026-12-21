@@ -1,0 +1,31 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Local Python environments and caches
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Persistent browser profile; it may contain user session state.
+data/browser_context/
+
+# Locally generated collection data and databases
+*.sqlite
+*.sqlite3
+*.db
+*.jsonl
+california_lawyer_urls.json
+california_locations.json
+profile_sample.json
+
+# Logs and interrupted atomic writes
+*.log
+*.tmp
